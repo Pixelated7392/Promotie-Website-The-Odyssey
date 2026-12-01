@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Odyssey | Onderhoud</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Unhappy scenario: deze pagina wordt getoond als (een deel van) de website in onderhoud is -->
+    <main class="onderhoud">
+        <div class="icoon" aria-hidden="true">&#9875;</div>
+        <h1 id="onderhoud-melding">Momenteel is deze website in onderhoud.</h1>
+        <p>Odysseus is nog onderweg, en wij ook. Probeer het later nog eens.</p>
+        <a href="index.html" class="knop knop-rand">Opnieuw proberen</a>
+    </main>
+
+    <script>
+        /*
+         * Welke pagina is in onderhoud? Dat staat in de URL: onderhoud.html?pagina=informatie
+         * Voor de homepagina gaat de melding over de hele website,
+         * voor een andere pagina alleen over die pagina (zie de user stories).
+         */
+        const pagina = new URLSearchParams(window.location.search).get("pagina");
+        const melding = document.getElementById("onderhoud-melding");
+        const terugKnop = document.querySelector(".onderhoud .knop");
+
+        if (pagina && pagina !== "home") {
+            melding.textContent = "Momenteel is deze pagina in onderhoud.";
+            terugKnop.textContent = "Terug naar home";
+        }
+    </script>
+</body>
+</html>

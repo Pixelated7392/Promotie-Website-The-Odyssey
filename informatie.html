@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Odyssey | Algemene informatie</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js"></script>
+    <script>
+        // Unhappy scenario: informatiepagina in onderhoud (test met informatie.html?test=onderhoud)
+        controleerOnderhoud("informatie");
+    </script>
+</head>
+<body>
+    <!-- ========== Header met navigatie ========== -->
+    <header class="site-header">
+        <nav class="nav" aria-label="Hoofdmenu">
+            <a href="index.html" class="logo">ODYSSEY</a>
+            <button class="menu-knop" aria-label="Menu openen" aria-expanded="false">&#9776;</button>
+            <ul class="menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="informatie.html" class="actief">Algemene informatie</a></li>
+                <li><a href="galerij.html">Galerij</a></li>
+                <li><a href="makers.html">De makers</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="pagina-kop">
+            <h1>Algemene informatie</h1>
+            <p>Alles over het verhaal, de personages en de film.</p>
+        </section>
+
+        <!-- ========== Kenmerken en specificaties ========== -->
+        <section class="sectie">
+            <div class="container">
+                <div class="sectie-titel">
+                    <h2>De film in het kort</h2>
+                </div>
+                <dl class="specs">
+                    <div><dt>Titel</dt><dd>The Odyssey</dd></div>
+                    <div><dt>Regie en scenario</dt><dd>Christopher Nolan</dd></div>
+                    <div><dt>Gebaseerd op</dt><dd>De Odyssee van Homerus</dd></div>
+                    <div><dt>Genre</dt><dd>Avontuur, actie, mythologie</dd></div>
+                    <div><dt>Distributeur</dt><dd>Universal Pictures</dd></div>
+                    <div><dt>In de bioscoop</dt><dd>Juli 2026</dd></div>
+                    <div><dt>Opgenomen met</dt><dd>IMAX-filmcamera's</dd></div>
+                    <div><dt>Hoofdrol</dt><dd>Matt Damon als Odysseus</dd></div>
+                </dl>
+            </div>
+        </section>
+
+        <!-- ========== Het verhaal ========== -->
+        <section class="sectie sectie-licht">
+            <div class="container tekst-beeld">
+                <div>
+                    <h2>Het verhaal</h2>
+                    <p>Tien jaar lang vochten de Grieken tegen Troje. Pas met de list van het houten paard, bedacht door Odysseus, viel de stad. Nu wil hij nog maar één ding: naar huis.</p>
+                    <p>Maar Odysseus maakt de zeegod Poseidon woedend. Daardoor duurt zijn reis nog eens tien jaar. Ondertussen wachten op Ithaka zijn vrouw Penelope en zijn zoon Telemachus, terwijl hun paleis vol zit met mannen die zijn troon willen.</p>
+                </div>
+                <img src="img/paard.svg" alt="Het houten paard voor de muren van Troje">
+            </div>
+        </section>
+
+        <!-- ========== Personages uit de mythe ========== -->
+        <section class="sectie">
+            <div class="container">
+                <div class="sectie-titel">
+                    <h2>De personages</h2>
+                    <p>De belangrijkste figuren uit het verhaal van Homerus.</p>
+                </div>
+                <div class="raster">
+                    <article class="kaart">
+                        <h3>Odysseus</h3>
+                        <p>Koning van Ithaka en de slimste van alle Griekse helden. Hij vertrouwt meer op zijn verstand dan op zijn zwaard.</p>
+                    </article>
+                    <article class="kaart">
+                        <h3>Penelope</h3>
+                        <p>De vrouw van Odysseus. Twintig jaar lang blijft ze trouw en houdt ze de mannen die met haar willen trouwen slim op afstand.</p>
+                    </article>
+                    <article class="kaart">
+                        <h3>Telemachus</h3>
+                        <p>De zoon van Odysseus. Hij was een baby toen zijn vader vertrok en gaat nu zelf op zoek naar hem.</p>
+                    </article>
+                    <article class="kaart">
+                        <h3>Poseidon</h3>
+                        <p>De god van de zee. Hij is woedend op Odysseus en stuurt storm na storm op hem af.</p>
+                    </article>
+                    <article class="kaart">
+                        <h3>Polyphemus</h3>
+                        <p>Een reusachtige cycloop met één oog en de zoon van Poseidon. Hij sluit Odysseus en zijn mannen op in zijn grot.</p>
+                    </article>
+                    <article class="kaart">
+                        <h3>Circe</h3>
+                        <p>Een tovenares die op een eiland woont en mannen in dieren verandert.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== Cast ========== -->
+        <section class="sectie sectie-licht">
+            <div class="container">
+                <div class="sectie-titel">
+                    <h2>De cast</h2>
+                    <p>Een greep uit de acteurs die meespelen in de film.</p>
+                </div>
+                <ul class="cast">
+                    <li>Matt Damon</li>
+                    <li>Tom Holland</li>
+                    <li>Zendaya</li>
+                    <li>Anne Hathaway</li>
+                    <li>Lupita Nyong'o</li>
+                    <li>Robert Pattinson</li>
+                    <li>Charlize Theron</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- ========== Locaties (settings) ========== -->
+        <section class="sectie">
+            <div class="container">
+                <div class="sectie-titel">
+                    <h2>De reis</h2>
+                    <p>Plekken die Odysseus tegenkomt op zijn tocht naar huis.</p>
+                </div>
+                <ol class="tijdlijn">
+                    <li><strong>Troje</strong> &ndash; Het einde van de oorlog en het begin van de reis.</li>
+                    <li><strong>Het eiland van de cyclopen</strong> &ndash; Gevangen in de grot van Polyphemus.</li>
+                    <li><strong>Het eiland van Circe</strong> &ndash; Een tovenares met gevaarlijke krachten.</li>
+                    <li><strong>De rotsen van de sirenen</strong> &ndash; Een gezang waar geen zeeman weerstand aan kan bieden.</li>
+                    <li><strong>Ithaka</strong> &ndash; Eindelijk thuis, maar de grootste strijd moet nog komen.</li>
+                </ol>
+            </div>
+        </section>
+
+        <section class="cta-blok">
+            <h2>Zie de reis in beeld</h2>
+            <p>Bekijk de illustraties van de belangrijkste momenten uit het verhaal.</p>
+            <a href="galerij.html" class="knop">Naar de galerij</a>
+        </section>
+    </main>
+
+    <!-- ========== Footer ========== -->
+    <footer class="site-footer">
+        <div class="container">
+            <a href="index.html" class="logo">ODYSSEY</a>
+            <p>Schoolproject MBO Utrecht &middot; <span class="jaar">2026</span></p>
+            <p>Dit is geen officiële website van de film of de filmstudio.</p>
+        </div>
+    </footer>
+</body>
+</html>

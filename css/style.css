@@ -1,0 +1,721 @@
+/* =====================================================
+   The Odyssey - promotie-website
+   Eén stylesheet voor alle pagina's.
+   Mobile first: eerst de stijl voor kleine schermen,
+   daarna met media queries de stijl voor grotere schermen.
+   ===================================================== */
+
+/* ---------- Variabelen: kleuren en maten op één plek ---------- */
+:root {
+    --zee-donker: #06141f;
+    --zee: #0b2a3c;
+    --zee-licht: #164a63;
+    --goud: #d4a84b;
+    --goud-licht: #f0d58a;
+    --tekst: #e8e3d6;
+    --tekst-zacht: #a9b4ba;
+    --fout: #e0605a;
+    --goed: #6fcf97;
+    --rand: rgba(212, 168, 75, 0.35);
+    --ruimte: 20px;
+    --max-breedte: 1150px;
+    --titel-font: Georgia, "Times New Roman", serif;
+    --tekst-font: "Segoe UI", Arial, Helvetica, sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--tekst-font);
+    line-height: 1.6;
+    color: var(--tekst);
+    background-color: var(--zee-donker);
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+a {
+    color: var(--goud);
+}
+
+h1,
+h2,
+h3 {
+    font-family: var(--titel-font);
+    font-weight: normal;
+    letter-spacing: 0.05em;
+    line-height: 1.2;
+}
+
+/* Gecentreerde inhoud met maximale breedte */
+.container {
+    width: 100%;
+    max-width: var(--max-breedte);
+    margin: 0 auto;
+    padding: 0 var(--ruimte);
+}
+
+/* ---------- Header en navigatie ---------- */
+.site-header {
+    position: sticky; /* blijft bovenin staan tijdens het scrollen */
+    top: 0;
+    z-index: 100;
+    background-color: rgba(6, 20, 31, 0.92);
+    border-bottom: 1px solid var(--rand);
+}
+
+.nav {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px var(--ruimte);
+    max-width: var(--max-breedte);
+    margin: 0 auto;
+}
+
+.logo {
+    font-family: var(--titel-font);
+    font-size: 1.3rem;
+    letter-spacing: 0.3em;
+    color: var(--goud);
+    text-decoration: none;
+}
+
+/* Hamburgerknop: alleen zichtbaar op mobiel */
+.menu-knop {
+    background: none;
+    border: 1px solid var(--rand);
+    color: var(--goud);
+    font-size: 1.4rem;
+    padding: 2px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* Op mobiel staat het menu dicht tot je op de knop drukt */
+.menu {
+    display: none;
+    width: 100%;
+    list-style: none;
+    padding-top: 10px;
+}
+
+.menu.open {
+    display: block;
+}
+
+.menu a {
+    display: block;
+    padding: 10px 0;
+    color: var(--tekst);
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 0.15em;
+}
+
+.menu a:hover,
+.menu a.actief {
+    color: var(--goud);
+}
+
+/* ---------- Knoppen ---------- */
+.knop {
+    display: inline-block;
+    padding: 12px 28px;
+    border: 2px solid var(--goud);
+    border-radius: 2px;
+    background-color: var(--goud);
+    color: var(--zee-donker);
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.knop:hover {
+    background-color: transparent;
+    color: var(--goud);
+}
+
+.knop-rand {
+    background-color: transparent;
+    color: var(--goud);
+}
+
+.knop-rand:hover {
+    background-color: var(--goud);
+    color: var(--zee-donker);
+}
+
+/* ---------- Hero (grote banner bovenaan de homepagina) ---------- */
+.hero {
+    position: relative;
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 60px var(--ruimte);
+    background-image:
+        linear-gradient(rgba(6, 20, 31, 0.35), rgba(6, 20, 31, 0.9)),
+        url("../img/hero.svg");
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-inhoud {
+    max-width: 720px;
+}
+
+.hero .ondertitel {
+    color: var(--goud);
+    text-transform: uppercase;
+    letter-spacing: 0.35em;
+    font-size: 0.8rem;
+}
+
+.hero h1 {
+    font-size: 2.6rem;
+    letter-spacing: 0.2em;
+    margin: 15px 0;
+    text-transform: uppercase;
+}
+
+.hero p {
+    color: var(--tekst);
+    margin-bottom: 30px;
+}
+
+.hero .knoppen {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+}
+
+/* ---------- Secties ---------- */
+.sectie {
+    padding: 70px 0;
+}
+
+.sectie-licht {
+    background-color: var(--zee);
+}
+
+.sectie-titel {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.sectie-titel h2 {
+    font-size: 2rem;
+    color: var(--goud);
+}
+
+.sectie-titel p {
+    color: var(--tekst-zacht);
+    max-width: 650px;
+    margin: 10px auto 0;
+}
+
+/* Kleine kop boven een pagina (niet-home pagina's) */
+.pagina-kop {
+    padding: 80px 0 50px;
+    text-align: center;
+    background:
+        linear-gradient(rgba(6, 20, 31, 0.5), var(--zee-donker)),
+        url("../img/storm.svg") center / cover;
+}
+
+.pagina-kop h1 {
+    font-size: 2.4rem;
+    color: var(--goud);
+    text-transform: uppercase;
+    letter-spacing: 0.2em;
+}
+
+.pagina-kop p {
+    color: var(--tekst-zacht);
+    margin-top: 10px;
+}
+
+/* ---------- Raster met kaarten (mobiel: onder elkaar) ---------- */
+.raster {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--ruimte);
+}
+
+.kaart {
+    background-color: rgba(255, 255, 255, 0.04);
+    border: 1px solid var(--rand);
+    padding: 25px;
+    border-radius: 4px;
+}
+
+.kaart h3 {
+    color: var(--goud);
+    margin-bottom: 10px;
+}
+
+/* ---------- Tekst met afbeelding naast elkaar ---------- */
+.tekst-beeld {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 30px;
+    align-items: center;
+}
+
+.tekst-beeld img {
+    border: 1px solid var(--rand);
+    border-radius: 4px;
+}
+
+.tekst-beeld p + p {
+    margin-top: 12px;
+}
+
+/* ---------- Call-to-action blok ---------- */
+.cta-blok {
+    text-align: center;
+    padding: 60px var(--ruimte);
+    border-top: 1px solid var(--rand);
+    border-bottom: 1px solid var(--rand);
+}
+
+.cta-blok h2 {
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+}
+
+.cta-blok p {
+    color: var(--tekst-zacht);
+    margin-bottom: 25px;
+}
+
+/* ---------- Footer ---------- */
+.site-footer {
+    padding: 40px 0;
+    text-align: center;
+    color: var(--tekst-zacht);
+    font-size: 0.85rem;
+    border-top: 1px solid var(--rand);
+}
+
+.site-footer .logo {
+    display: inline-block;
+    margin-bottom: 10px;
+}
+
+/* ---------- Onderhoudspagina ---------- */
+.onderhoud {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: var(--ruimte);
+    background:
+        linear-gradient(rgba(6, 20, 31, 0.7), rgba(6, 20, 31, 0.95)),
+        url("../img/storm.svg") center / cover;
+}
+
+.onderhoud .icoon {
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+.onderhoud h1 {
+    color: var(--goud);
+    margin-bottom: 15px;
+}
+
+.onderhoud p {
+    max-width: 480px;
+    margin-bottom: 25px;
+    color: var(--tekst-zacht);
+}
+
+/* =====================================================
+   Media queries: grotere schermen
+   ===================================================== */
+
+/* Tablet en groter */
+@media (min-width: 768px) {
+    .hero h1 {
+        font-size: 4rem;
+    }
+
+    .raster {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .tekst-beeld {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    /* Even rijen: afbeelding links, tekst rechts */
+    .tekst-beeld.omgedraaid img {
+        order: -1;
+    }
+}
+
+/* Desktop */
+@media (min-width: 992px) {
+    /* Hamburgerknop weg, menu altijd zichtbaar naast het logo */
+    .menu-knop {
+        display: none;
+    }
+
+    .menu {
+        display: flex;
+        width: auto;
+        gap: 28px;
+        padding-top: 0;
+    }
+
+    .raster {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .hero h1 {
+        font-size: 5rem;
+    }
+}
+
+/* =====================================================
+   Galerij
+   ===================================================== */
+
+/* Raster: 1 kolom op mobiel, meer kolommen op grotere schermen */
+.galerij {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--ruimte);
+}
+
+.galerij-item {
+    position: relative;
+    overflow: hidden;
+    border: 1px solid var(--rand);
+    border-radius: 4px;
+    cursor: zoom-in;
+    aspect-ratio: 3 / 2;
+}
+
+.galerij-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s;
+}
+
+.galerij-item:hover img,
+.galerij-item:focus img {
+    transform: scale(1.06);
+}
+
+.galerij-item figcaption {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding: 10px 14px;
+    font-family: var(--titel-font);
+    background: linear-gradient(transparent, rgba(6, 20, 31, 0.9));
+}
+
+/* Unhappy scenario: placeholder als een afbeelding niet laadt */
+.galerij-item.niet-beschikbaar {
+    cursor: default;
+}
+
+.placeholder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    padding: 20px;
+    text-align: center;
+    color: var(--tekst-zacht);
+    background: repeating-linear-gradient(45deg, #0b2a3c, #0b2a3c 12px, #0e3247 12px, #0e3247 24px);
+}
+
+/* Lightbox: de vergrote afbeelding over de hele pagina */
+.lightbox {
+    position: fixed;
+    inset: 0;
+    z-index: 200;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: var(--ruimte);
+    background-color: rgba(0, 0, 0, 0.9);
+}
+
+/* Het hidden-attribuut moet winnen van display: flex */
+.lightbox[hidden] {
+    display: none;
+}
+
+.lightbox figure {
+    max-width: 1100px;
+    text-align: center;
+}
+
+.lightbox img {
+    max-height: 80vh;
+    margin: 0 auto;
+    border: 1px solid var(--rand);
+}
+
+.lightbox figcaption {
+    margin-top: 12px;
+    font-family: var(--titel-font);
+    color: var(--goud);
+}
+
+.lightbox-sluiten {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    background: none;
+    border: none;
+    color: var(--tekst);
+    font-size: 2.5rem;
+    cursor: pointer;
+}
+
+@media (min-width: 768px) {
+    .galerij {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 992px) {
+    .galerij {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* =====================================================
+   FAQ en formulier
+   ===================================================== */
+
+.faq {
+    max-width: 800px;
+}
+
+.faq details {
+    border-bottom: 1px solid var(--rand);
+    padding: 18px 0;
+}
+
+.faq summary {
+    font-family: var(--titel-font);
+    font-size: 1.15rem;
+    cursor: pointer;
+    list-style: none; /* standaard pijltje weg */
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.faq summary::-webkit-details-marker {
+    display: none;
+}
+
+/* Eigen plus/min-teken */
+.faq summary::after {
+    content: "+";
+    color: var(--goud);
+    font-size: 1.4rem;
+    line-height: 1;
+}
+
+.faq details[open] summary::after {
+    content: "\2212";
+}
+
+.faq details p {
+    margin-top: 12px;
+    color: var(--tekst-zacht);
+}
+
+.formulier-blok {
+    max-width: 700px;
+}
+
+.formulier .veld {
+    margin-bottom: 18px;
+}
+
+.formulier label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+.formulier input,
+.formulier select,
+.formulier textarea {
+    width: 100%;
+    padding: 12px;
+    font: inherit;
+    color: var(--tekst);
+    background-color: var(--zee-donker);
+    border: 1px solid var(--rand);
+    border-radius: 3px;
+}
+
+.formulier input:focus,
+.formulier select:focus,
+.formulier textarea:focus {
+    outline: 2px solid var(--goud);
+    border-color: var(--goud);
+}
+
+.formulier .ongeldig {
+    border-color: var(--fout);
+}
+
+.veld-fout {
+    display: block;
+    min-height: 1.2em;
+    margin-top: 4px;
+    font-size: 0.85rem;
+    color: var(--fout);
+}
+
+.melding {
+    padding: 15px 20px;
+    border-radius: 3px;
+    border-left: 4px solid;
+    background-color: rgba(255, 255, 255, 0.05);
+}
+
+.melding-fout {
+    border-color: var(--fout);
+    color: var(--fout);
+}
+
+.melding-goed {
+    border-color: var(--goed);
+    color: var(--goed);
+}
+
+/* =====================================================
+   Informatiepagina
+   ===================================================== */
+
+/* Specificaties: label (dt) en waarde (dd) in een raster */
+.specs {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1px;
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: var(--rand);
+    border: 1px solid var(--rand);
+}
+
+.specs div {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 14px 18px;
+    background-color: var(--zee-donker);
+}
+
+.specs dt {
+    color: var(--tekst-zacht);
+}
+
+.specs dd {
+    font-family: var(--titel-font);
+    text-align: right;
+}
+
+/* Cast: namen als labels naast elkaar */
+.cast {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    list-style: none;
+}
+
+.cast li {
+    padding: 10px 22px;
+    border: 1px solid var(--goud);
+    border-radius: 30px;
+    font-family: var(--titel-font);
+}
+
+/* Tijdlijn van de reis */
+.tijdlijn {
+    max-width: 700px;
+    margin: 0 auto;
+    padding-left: 30px;
+    border-left: 2px solid var(--goud);
+    list-style: none;
+}
+
+.tijdlijn li {
+    position: relative;
+    margin-bottom: 25px;
+}
+
+/* Bolletje op de lijn */
+.tijdlijn li::before {
+    content: "";
+    position: absolute;
+    left: -38px;
+    top: 6px;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background-color: var(--goud);
+}
+
+.tijdlijn strong {
+    color: var(--goud);
+    font-family: var(--titel-font);
+}
+
+@media (min-width: 768px) {
+    .specs {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+/* Balk boven de galerij met de downloadknop */
+.download-balk {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: var(--ruimte);
+    color: var(--tekst-zacht);
+}
+
+#download-fout {
+    margin-bottom: var(--ruimte);
+}

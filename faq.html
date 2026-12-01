@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Odyssey | FAQ</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js"></script>
+    <script>
+        controleerOnderhoud("faq");
+    </script>
+</head>
+<body>
+    <!-- ========== Header met navigatie ========== -->
+    <header class="site-header">
+        <nav class="nav" aria-label="Hoofdmenu">
+            <a href="index.html" class="logo">ODYSSEY</a>
+            <button class="menu-knop" aria-label="Menu openen" aria-expanded="false">&#9776;</button>
+            <ul class="menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="informatie.html">Algemene informatie</a></li>
+                <li><a href="galerij.html">Galerij</a></li>
+                <li><a href="makers.html">De makers</a></li>
+                <li><a href="faq.html" class="actief">FAQ</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="pagina-kop">
+            <h1>Veelgestelde vragen</h1>
+            <p>Staat je vraag er niet tussen? Stel hem onderaan de pagina.</p>
+        </section>
+
+        <!-- ========== De vragen: de belangrijkste bovenaan ========== -->
+        <section class="sectie">
+            <div class="container faq">
+                <!-- <details> en <summary> maken een uitklapblok zonder JavaScript -->
+                <details open>
+                    <summary>Waar gaat The Odyssey over?</summary>
+                    <p>De film volgt de Griekse koning Odysseus, die na de Trojaanse oorlog probeert terug te keren naar zijn eiland Ithaka. Onderweg krijgt hij te maken met monsters, goden en stormen. Het verhaal is gebaseerd op de Odyssee van de Griekse dichter Homerus.</p>
+                </details>
+                <details>
+                    <summary>Wie heeft de film gemaakt?</summary>
+                    <p>The Odyssey is geschreven en geregisseerd door Christopher Nolan, bekend van onder andere Inception, Interstellar en Oppenheimer. Meer over de makers lees je op de pagina <a href="makers.html">De makers</a>.</p>
+                </details>
+                <details>
+                    <summary>Waar kan ik de film het beste zien?</summary>
+                    <p>De film is opgenomen met IMAX-filmcamera's. In een IMAX-bioscoop zie je het beeld dus het grootst. Een gewone bioscoopzaal kan natuurlijk ook.</p>
+                </details>
+                <details>
+                    <summary>Moet ik het verhaal van Homerus kennen?</summary>
+                    <p>Nee. De film vertelt het verhaal vanaf het begin. Ken je de mythe wel, dan herken je misschien de cycloop, de sirenen en het paard van Troje.</p>
+                </details>
+                <details>
+                    <summary>Is de film geschikt voor kinderen?</summary>
+                    <p>Kijk voor de leeftijdsgrens altijd bij Kijkwijzer of bij je bioscoop. Daar staat precies voor welke leeftijd de film geschikt is.</p>
+                </details>
+                <details>
+                    <summary>Is dit de officiële website van de film?</summary>
+                    <p>Nee. Deze website is een schoolproject van studenten Software Developer van MBO Utrecht.</p>
+                </details>
+            </div>
+        </section>
+
+        <!-- ========== Vraagformulier ========== -->
+        <section class="sectie sectie-licht" id="vraag">
+            <div class="container formulier-blok">
+                <div class="sectie-titel">
+                    <h2>Stel je vraag</h2>
+                    <p>Vul het formulier in. Velden met een * zijn verplicht.</p>
+                </div>
+
+                <!-- Unhappy scenario: deze melding verschijnt als het formulier niet kan laden -->
+                <p class="melding melding-fout" id="formulier-fout" hidden>
+                    Het vraagformulier kan momenteel niet worden geladen. Probeer het later opnieuw.
+                </p>
+
+                <!-- novalidate: wij controleren de velden zelf met JavaScript -->
+                <form class="formulier" id="vraag-formulier" novalidate>
+                    <div class="veld">
+                        <label for="naam">Naam *</label>
+                        <input type="text" id="naam" name="naam" required>
+                        <span class="veld-fout"></span>
+                    </div>
+                    <div class="veld">
+                        <label for="email">E-mailadres *</label>
+                        <input type="email" id="email" name="email" required>
+                        <span class="veld-fout"></span>
+                    </div>
+                    <div class="veld">
+                        <label for="onderwerp">Onderwerp *</label>
+                        <select id="onderwerp" name="onderwerp" required>
+                            <option value="">Kies een onderwerp</option>
+                            <option value="film">Over de film</option>
+                            <option value="bioscoop">Bioscoop en tickets</option>
+                            <option value="website">Over deze website</option>
+                            <option value="anders">Iets anders</option>
+                        </select>
+                        <span class="veld-fout"></span>
+                    </div>
+                    <div class="veld">
+                        <label for="vraag-tekst">Je vraag *</label>
+                        <textarea id="vraag-tekst" name="vraag" rows="5" required></textarea>
+                        <span class="veld-fout"></span>
+                    </div>
+                    <button type="submit" class="knop">Verstuur vraag</button>
+                </form>
+
+                <p class="melding melding-goed" id="formulier-bedankt" hidden>
+                    Bedankt voor je vraag! We sturen je zo snel mogelijk een antwoord.
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <!-- ========== Footer ========== -->
+    <footer class="site-footer">
+        <div class="container">
+            <a href="index.html" class="logo">ODYSSEY</a>
+            <p>Schoolproject MBO Utrecht &middot; <span class="jaar">2026</span></p>
+            <p>Dit is geen officiële website van de film of de filmstudio.</p>
+        </div>
+    </footer>
+
+    <script src="js/faq.js"></script>
+</body>
+</html>

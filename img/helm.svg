@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <title>Een bronzen Griekse helm met een speer</title>
+  <defs>
+    <radialGradient id="bg" cx="0.5" cy="0.45" r="0.7">
+      <stop offset="0" stop-color="#1d3a4c"/>
+      <stop offset="1" stop-color="#050d14"/>
+    </radialGradient>
+    <linearGradient id="brons" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f0d58a"/>
+      <stop offset="0.5" stop-color="#b8862f"/>
+      <stop offset="1" stop-color="#5c3d12"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <path d="M250 700 L950 120" stroke="#8a6a3a" stroke-width="14" stroke-linecap="round"/>
+  <path d="M950 120 L1000 70 L985 135 Z" fill="#c9c9c9"/>
+  <path d="M600 140 Q760 140 790 330 L790 560 L700 560 L700 420 Q700 380 660 380 L645 560 L555 560 L540 380 Q500 380 500 420 L500 560 L410 560 L410 330 Q440 140 600 140 Z" fill="url(#brons)" stroke="#3a260b" stroke-width="6"/>
+  <path d="M560 300 L640 300 L630 380 L570 380 Z" fill="#050d14"/>
+  <path d="M470 300 Q600 270 730 300" stroke="#3a260b" stroke-width="6" fill="none"/>
+  <path d="M600 140 Q620 60 560 40 Q700 20 760 90 Q700 80 680 150 Z" fill="#8c2f2a"/>
+</svg>

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Odyssey | Galerij</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js"></script>
+    <script>
+        controleerOnderhoud("galerij");
+    </script>
+</head>
+<body>
+    <!-- ========== Header met navigatie ========== -->
+    <header class="site-header">
+        <nav class="nav" aria-label="Hoofdmenu">
+            <a href="index.html" class="logo">ODYSSEY</a>
+            <button class="menu-knop" aria-label="Menu openen" aria-expanded="false">&#9776;</button>
+            <ul class="menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="informatie.html">Algemene informatie</a></li>
+                <li><a href="galerij.html" class="actief">Galerij</a></li>
+                <li><a href="makers.html">De makers</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="pagina-kop">
+            <h1>Galerij</h1>
+            <p>Klik op een afbeelding om hem groot te bekijken.</p>
+        </section>
+
+        <section class="sectie">
+            <div class="container">
+                <!-- Afbeeldingen downloaden (user story sprint 2) -->
+                <div class="download-balk">
+                    <p>Bewaar de illustraties voor persoonlijk gebruik.</p>
+                    <button class="knop knop-rand" id="download-knop">Download alle afbeeldingen</button>
+                </div>
+                <p class="melding melding-fout" id="download-fout" hidden>
+                    Het downloaden van afbeeldingen is momenteel niet beschikbaar.
+                </p>
+
+                <!--
+                    De galerij: minimaal 6 afbeeldingen in een raster.
+                    Elke afbeelding staat in een <figure> met een <figcaption>.
+                -->
+                <div class="galerij">
+                    <figure class="galerij-item">
+                        <img src="img/hero.svg" alt="Een Grieks schip vaart bij zonsondergang over een donkere zee">
+                        <figcaption>Vertrek uit Troje</figcaption>
+                    </figure>
+                    <figure class="galerij-item">
+                        <img src="img/paard.svg" alt="Het houten paard voor de muren van Troje">
+                        <figcaption>Het paard van Troje</figcaption>
+                    </figure>
+                    <figure class="galerij-item">
+                        <img src="img/cycloop.svg" alt="Het oog van de cycloop Polyphemus in een donkere grot">
+                        <figcaption>De cycloop</figcaption>
+                    </figure>
+                    <figure class="galerij-item">
+                        <img src="img/storm.svg" alt="Een storm op zee met bliksem en hoge golven">
+                        <figcaption>De woede van Poseidon</figcaption>
+                    </figure>
+                    <figure class="galerij-item">
+                        <img src="img/sirenen.svg" alt="De rotsen van de sirenen in het maanlicht">
+                        <figcaption>De sirenen</figcaption>
+                    </figure>
+                    <figure class="galerij-item">
+                        <img src="img/schip.svg" alt="Het schip van Odysseus op open zee onder een sterrenhemel">
+                        <figcaption>Een nacht op zee</figcaption>
+                    </figure>
+                    <figure class="galerij-item">
+                        <img src="img/helm.svg" alt="Een bronzen Griekse helm met een speer">
+                        <figcaption>De krijger</figcaption>
+                    </figure>
+                    <figure class="galerij-item">
+                        <img src="img/ithaka.svg" alt="Het eiland Ithaka bij zonsopgang met een paleis op de heuvel">
+                        <figcaption>Thuiskomst op Ithaka</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ========== Lightbox: de vergrote afbeelding ========== -->
+    <div class="lightbox" id="lightbox" hidden>
+        <button class="lightbox-sluiten" aria-label="Sluiten">&times;</button>
+        <figure>
+            <img src="" alt="" id="lightbox-afbeelding">
+            <figcaption id="lightbox-tekst"></figcaption>
+        </figure>
+    </div>
+
+    <!-- ========== Footer ========== -->
+    <footer class="site-footer">
+        <div class="container">
+            <a href="index.html" class="logo">ODYSSEY</a>
+            <p>Schoolproject MBO Utrecht &middot; <span class="jaar">2026</span></p>
+            <p>Dit is geen officiële website van de film of de filmstudio.</p>
+        </div>
+    </footer>
+
+    <script src="js/galerij.js"></script>
+</body>
+</html>

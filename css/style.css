@@ -513,3 +513,109 @@ h3 {
         grid-template-columns: repeat(3, 1fr);
     }
 }
+
+/* =====================================================
+   FAQ en formulier
+   ===================================================== */
+
+.faq {
+    max-width: 800px;
+}
+
+.faq details {
+    border-bottom: 1px solid var(--rand);
+    padding: 18px 0;
+}
+
+.faq summary {
+    font-family: var(--titel-font);
+    font-size: 1.15rem;
+    cursor: pointer;
+    list-style: none; /* standaard pijltje weg */
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.faq summary::-webkit-details-marker {
+    display: none;
+}
+
+/* Eigen plus/min-teken */
+.faq summary::after {
+    content: "+";
+    color: var(--goud);
+    font-size: 1.4rem;
+    line-height: 1;
+}
+
+.faq details[open] summary::after {
+    content: "\2212";
+}
+
+.faq details p {
+    margin-top: 12px;
+    color: var(--tekst-zacht);
+}
+
+.formulier-blok {
+    max-width: 700px;
+}
+
+.formulier .veld {
+    margin-bottom: 18px;
+}
+
+.formulier label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+.formulier input,
+.formulier select,
+.formulier textarea {
+    width: 100%;
+    padding: 12px;
+    font: inherit;
+    color: var(--tekst);
+    background-color: var(--zee-donker);
+    border: 1px solid var(--rand);
+    border-radius: 3px;
+}
+
+.formulier input:focus,
+.formulier select:focus,
+.formulier textarea:focus {
+    outline: 2px solid var(--goud);
+    border-color: var(--goud);
+}
+
+.formulier .ongeldig {
+    border-color: var(--fout);
+}
+
+.veld-fout {
+    display: block;
+    min-height: 1.2em;
+    margin-top: 4px;
+    font-size: 0.85rem;
+    color: var(--fout);
+}
+
+.melding {
+    padding: 15px 20px;
+    border-radius: 3px;
+    border-left: 4px solid;
+    background-color: rgba(255, 255, 255, 0.05);
+}
+
+.melding-fout {
+    border-color: var(--fout);
+    color: var(--fout);
+}
+
+.melding-goed {
+    border-color: var(--goed);
+    color: var(--goed);
+}

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Promotie-website (schoolproject) voor de film The Odyssey van Christopher Nolan.">
+    <title>The Odyssey | Home</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js"></script>
+    <script>
+        // Unhappy scenario: als de site in onderhoud is, meteen doorsturen
+        controleerOnderhoud("home");
+    </script>
+</head>
+<body>
+    <!-- ========== Header met navigatie ========== -->
+    <header class="site-header">
+        <nav class="nav" aria-label="Hoofdmenu">
+            <a href="index.html" class="logo">ODYSSEY</a>
+            <button class="menu-knop" aria-label="Menu openen" aria-expanded="false">&#9776;</button>
+            <ul class="menu">
+                <li><a href="index.html" class="actief">Home</a></li>
+                <li><a href="informatie.html">Algemene informatie</a></li>
+                <li><a href="galerij.html">Galerij</a></li>
+                <li><a href="makers.html">De makers</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- ========== Hero met call-to-action ========== -->
+        <section class="hero">
+            <div class="hero-inhoud">
+                <p class="ondertitel">Een film van Christopher Nolan</p>
+                <h1>The Odyssey</h1>
+                <p>Tien jaar oorlog. Tien jaar reizen. Eén man die alles riskeert om thuis te komen.</p>
+                <div class="knoppen">
+                    <!-- Call-to-action: zet de bezoeker aan tot actie -->
+                    <a href="informatie.html" class="knop">Ontdek de reis</a>
+                    <a href="galerij.html" class="knop knop-rand">Bekijk de galerij</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== Het verhaal ========== -->
+        <section class="sectie">
+            <div class="container tekst-beeld">
+                <div>
+                    <h2>Het verhaal</h2>
+                    <p>Na de val van Troje wil koning Odysseus maar één ding: terug naar zijn eiland Ithaka, naar zijn vrouw Penelope en zijn zoon Telemachus.</p>
+                    <p>Maar de goden hebben andere plannen. Zijn reis over zee wordt een tocht vol monsters, stormen en verleidingen, gebaseerd op het eeuwenoude gedicht van Homerus.</p>
+                </div>
+                <img src="img/schip.svg" alt="Het schip van Odysseus op open zee">
+            </div>
+        </section>
+
+        <!-- ========== Drie kenmerken ========== -->
+        <section class="sectie sectie-licht">
+            <div class="container">
+                <div class="sectie-titel">
+                    <h2>Een epische ervaring</h2>
+                    <p>Waarom je deze film op het grootst mogelijke scherm wilt zien.</p>
+                </div>
+                <div class="raster">
+                    <article class="kaart">
+                        <h3>Een klassieker</h3>
+                        <p>Het verhaal van de Odyssee wordt al bijna 3000 jaar verteld. Nu komt het tot leven op het witte doek.</p>
+                    </article>
+                    <article class="kaart">
+                        <h3>Gefilmd voor IMAX</h3>
+                        <p>De film is opgenomen met IMAX-filmcamera's, voor beelden die het hele scherm vullen.</p>
+                    </article>
+                    <article class="kaart">
+                        <h3>Een sterrencast</h3>
+                        <p>Met onder anderen Matt Damon als Odysseus. Lees meer over de cast op de informatiepagina.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== Tweede call-to-action ========== -->
+        <section class="cta-blok">
+            <h2>Heb je een vraag over de film?</h2>
+            <p>Bekijk de veelgestelde vragen of stuur ons zelf een vraag.</p>
+            <a href="faq.html" class="knop">Stel je vraag</a>
+        </section>
+    </main>
+
+    <!-- ========== Footer ========== -->
+    <footer class="site-footer">
+        <div class="container">
+            <a href="index.html" class="logo">ODYSSEY</a>
+            <p>Schoolproject MBO Utrecht &middot; <span class="jaar">2026</span></p>
+            <p>Dit is geen officiële website van de film of de filmstudio.</p>
+        </div>
+    </footer>
+</body>
+</html>

@@ -704,3 +704,18 @@ h3 {
         grid-template-columns: 1fr 1fr;
     }
 }
+
+/* Balk boven de galerij met de downloadknop */
+.download-balk {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: var(--ruimte);
+    color: var(--tekst-zacht);
+}
+
+#download-fout {
+    margin-bottom: var(--ruimte);
+}

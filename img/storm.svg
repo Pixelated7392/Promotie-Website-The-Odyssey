@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <title>Een storm op zee met bliksem en hoge golven</title>
+  <defs>
+    <linearGradient id="lucht" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#060c14"/>
+      <stop offset="1" stop-color="#1d3346"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#lucht)"/>
+  <g fill="#0d1a26" opacity="0.9">
+    <ellipse cx="300" cy="140" rx="380" ry="110"/>
+    <ellipse cx="900" cy="100" rx="460" ry="120"/>
+    <ellipse cx="1400" cy="160" rx="350" ry="110"/>
+  </g>
+  <path d="M1080 120 L1020 330 L1080 320 L1000 560 L1150 290 L1085 300 L1150 120 Z" fill="#f0d58a" opacity="0.85"/>
+  <g fill="#0b2a3c">
+    <path d="M0 620 Q200 470 400 600 T800 590 T1200 600 T1600 580 V900 H0 Z"/>
+  </g>
+  <g fill="#081c29">
+    <path d="M0 700 Q250 590 500 700 T1000 690 T1600 680 V900 H0 Z"/>
+  </g>
+  <g fill="none" stroke="#d4a84b" stroke-opacity="0.3" stroke-width="4">
+    <path d="M0 620 Q200 470 400 600 T800 590 T1200 600 T1600 580"/>
+    <path d="M0 700 Q250 590 500 700 T1000 690 T1600 680"/>
+  </g>
+</svg>

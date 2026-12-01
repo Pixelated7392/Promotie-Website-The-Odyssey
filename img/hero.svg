@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <title>Een Grieks schip vaart bij zonsondergang over een donkere zee</title>
+  <defs>
+    <linearGradient id="lucht" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b1d2e"/>
+      <stop offset="0.55" stop-color="#5a3a3a"/>
+      <stop offset="0.75" stop-color="#d98b4a"/>
+    </linearGradient>
+    <linearGradient id="zee" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1b3b4d"/>
+      <stop offset="1" stop-color="#050f18"/>
+    </linearGradient>
+    <radialGradient id="zon" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffe6a8"/>
+      <stop offset="1" stop-color="#ffe6a8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#lucht)"/>
+  <circle cx="800" cy="560" r="260" fill="url(#zon)"/>
+  <circle cx="800" cy="560" r="90" fill="#ffd98a"/>
+  <path d="M0 520 L180 470 L330 505 L470 455 L600 520 Z" fill="#2a2433" opacity="0.8"/>
+  <path d="M1050 520 L1200 440 L1330 490 L1450 450 L1600 500 L1600 520 Z" fill="#2a2433" opacity="0.8"/>
+  <rect y="560" width="1600" height="340" fill="url(#zee)"/>
+  <g stroke="#d4a84b" stroke-opacity="0.35" stroke-width="3" fill="none">
+    <path d="M620 600 H980"/><path d="M660 630 H940"/><path d="M700 660 H900"/>
+    <path d="M100 700 q40 -15 80 0 t80 0 t80 0"/><path d="M1200 740 q40 -15 80 0 t80 0 t80 0"/>
+  </g>
+  <g transform="translate(560 420)" fill="#0a0d12">
+    <path d="M0 150 Q240 210 480 150 L430 185 Q240 215 50 185 Z"/>
+    <path d="M-20 150 Q-35 110 -10 95 Q5 120 0 150 Z"/>
+    <path d="M480 150 Q510 105 490 80 Q470 110 480 150 Z"/>
+    <rect x="232" y="-90" width="8" height="245"/>
+    <path d="M110 -70 Q236 -95 362 -70 L350 115 Q236 95 122 115 Z" fill="#1a1414"/>
+    <path d="M236 -70 V105" stroke="#d4a84b" stroke-width="4"/>
+    <circle cx="236" cy="20" r="34" fill="none" stroke="#d4a84b" stroke-width="4"/>
+    <g stroke="#0a0d12" stroke-width="5">
+      <path d="M80 175 L40 235"/><path d="M140 182 L100 242"/><path d="M200 186 L160 246"/>
+      <path d="M270 186 L250 246"/><path d="M330 182 L320 242"/><path d="M390 175 L390 235"/>
+    </g>
+  </g>
+</svg>

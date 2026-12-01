@@ -619,3 +619,88 @@ h3 {
     border-color: var(--goed);
     color: var(--goed);
 }
+
+/* =====================================================
+   Informatiepagina
+   ===================================================== */
+
+/* Specificaties: label (dt) en waarde (dd) in een raster */
+.specs {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1px;
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: var(--rand);
+    border: 1px solid var(--rand);
+}
+
+.specs div {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 14px 18px;
+    background-color: var(--zee-donker);
+}
+
+.specs dt {
+    color: var(--tekst-zacht);
+}
+
+.specs dd {
+    font-family: var(--titel-font);
+    text-align: right;
+}
+
+/* Cast: namen als labels naast elkaar */
+.cast {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    list-style: none;
+}
+
+.cast li {
+    padding: 10px 22px;
+    border: 1px solid var(--goud);
+    border-radius: 30px;
+    font-family: var(--titel-font);
+}
+
+/* Tijdlijn van de reis */
+.tijdlijn {
+    max-width: 700px;
+    margin: 0 auto;
+    padding-left: 30px;
+    border-left: 2px solid var(--goud);
+    list-style: none;
+}
+
+.tijdlijn li {
+    position: relative;
+    margin-bottom: 25px;
+}
+
+/* Bolletje op de lijn */
+.tijdlijn li::before {
+    content: "";
+    position: absolute;
+    left: -38px;
+    top: 6px;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background-color: var(--goud);
+}
+
+.tijdlijn strong {
+    color: var(--goud);
+    font-family: var(--titel-font);
+}
+
+@media (min-width: 768px) {
+    .specs {
+        grid-template-columns: 1fr 1fr;
+    }
+}

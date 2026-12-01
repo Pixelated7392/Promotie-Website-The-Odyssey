@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <title>Het eiland Ithaka bij zonsopgang met een paleis op de heuvel</title>
+  <defs>
+    <linearGradient id="lucht" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f2c98a"/>
+      <stop offset="1" stop-color="#f6e7c8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#lucht)"/>
+  <circle cx="300" cy="420" r="80" fill="#fff3d6"/>
+  <path d="M250 520 Q450 300 650 360 Q800 260 1000 520 Z" fill="#7a8f5a"/>
+  <path d="M380 520 Q600 380 900 520 Z" fill="#5e7444"/>
+  <g transform="translate(560 300)" fill="#efe6d2" stroke="#8a7a5c" stroke-width="3">
+    <rect x="0" y="40" width="160" height="70"/>
+    <path d="M-10 40 L80 0 L170 40 Z"/>
+    <g fill="#d8ccb0"><rect x="15" y="50" width="12" height="60"/><rect x="50" y="50" width="12" height="60"/><rect x="98" y="50" width="12" height="60"/><rect x="133" y="50" width="12" height="60"/></g>
+  </g>
+  <rect y="520" width="1200" height="280" fill="#2f7a99"/>
+  <g stroke="#ffffff" stroke-opacity="0.5" stroke-width="3" fill="none">
+    <path d="M100 580 H260"/><path d="M500 620 H700"/><path d="M880 590 H1060"/><path d="M300 690 H520"/>
+  </g>
+</svg>

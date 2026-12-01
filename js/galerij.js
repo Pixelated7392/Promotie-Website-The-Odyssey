@@ -82,3 +82,46 @@ document.addEventListener("keydown", function (event) {
         sluitLightbox();
     }
 });
+
+/* =====================================================
+   Afbeeldingen downloaden (sprint 2)
+   ===================================================== */
+
+const downloadKnop = document.getElementById("download-knop");
+const downloadFout = document.getElementById("download-fout");
+
+/*
+ * Downloadt één bestand: we maken een tijdelijke link met het
+ * download-attribuut en klikken daar met JavaScript op.
+ */
+function downloadBestand(adres) {
+    const link = document.createElement("a");
+    link.href = adres;
+    link.download = adres.split("/").pop(); // bestandsnaam, bijv. "cycloop.svg"
+    document.body.appendChild(link);
+    link.click();
+    link.remove();
+}
+
+/*
+ * Downloadt alle afbeeldingen die beschikbaar zijn (dus niet de placeholders).
+ * Tussen elke download zit een korte pauze, anders blokkeert de browser ze.
+ */
+function downloadAlles() {
+    const afbeeldingen = document.querySelectorAll(".galerij-item:not(.niet-beschikbaar) img");
+
+    // Unhappy scenario: er is niets om te downloaden
+    if (afbeeldingen.length === 0 || haalTestModus() === "geen-download") {
+        downloadFout.hidden = false;
+        return;
+    }
+
+    downloadFout.hidden = true;
+    afbeeldingen.forEach(function (afbeelding, nummer) {
+        setTimeout(function () {
+            downloadBestand(afbeelding.getAttribute("src"));
+        }, nummer * 400);
+    });
+}
+
+downloadKnop.addEventListener("click", downloadAlles);

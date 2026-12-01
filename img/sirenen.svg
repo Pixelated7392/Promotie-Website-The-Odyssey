@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <title>De rotsen van de sirenen in het maanlicht</title>
+  <defs>
+    <linearGradient id="lucht" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#140c24"/>
+      <stop offset="1" stop-color="#3b2a5c"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#lucht)"/>
+  <circle cx="850" cy="200" r="110" fill="#f3ead2"/>
+  <rect y="560" width="1200" height="240" fill="#120f22"/>
+  <path d="M780 560 H920 V800 H780 Z" fill="#f3ead2" opacity="0.15"/>
+  <path d="M100 560 L200 360 L260 420 L330 300 L430 560 Z" fill="#0a0814"/>
+  <path d="M700 560 L760 440 L820 480 L900 380 L1000 560 Z" fill="#0a0814"/>
+  <g fill="#0a0814">
+    <circle cx="330" cy="268" r="20"/>
+    <path d="M318 285 Q305 330 315 380 L345 380 Q355 330 342 285 Z"/>
+    <path d="M335 300 Q380 270 395 230" stroke="#0a0814" stroke-width="10" fill="none" stroke-linecap="round"/>
+    <circle cx="900" cy="348" r="18"/>
+    <path d="M889 364 Q878 400 886 440 L912 440 Q920 400 910 364 Z"/>
+  </g>
+  <g fill="none" stroke="#d4a84b" stroke-opacity="0.6" stroke-width="3">
+    <path d="M410 220 q20 -20 40 0 t40 0"/><path d="M430 180 q20 -20 40 0 t40 0"/>
+    <path d="M940 300 q20 -20 40 0 t40 0"/>
+  </g>
+</svg>

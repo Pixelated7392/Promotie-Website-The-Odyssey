@@ -398,3 +398,118 @@ h3 {
         font-size: 5rem;
     }
 }
+
+/* =====================================================
+   Galerij
+   ===================================================== */
+
+/* Raster: 1 kolom op mobiel, meer kolommen op grotere schermen */
+.galerij {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--ruimte);
+}
+
+.galerij-item {
+    position: relative;
+    overflow: hidden;
+    border: 1px solid var(--rand);
+    border-radius: 4px;
+    cursor: zoom-in;
+    aspect-ratio: 3 / 2;
+}
+
+.galerij-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s;
+}
+
+.galerij-item:hover img,
+.galerij-item:focus img {
+    transform: scale(1.06);
+}
+
+.galerij-item figcaption {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding: 10px 14px;
+    font-family: var(--titel-font);
+    background: linear-gradient(transparent, rgba(6, 20, 31, 0.9));
+}
+
+/* Unhappy scenario: placeholder als een afbeelding niet laadt */
+.galerij-item.niet-beschikbaar {
+    cursor: default;
+}
+
+.placeholder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    padding: 20px;
+    text-align: center;
+    color: var(--tekst-zacht);
+    background: repeating-linear-gradient(45deg, #0b2a3c, #0b2a3c 12px, #0e3247 12px, #0e3247 24px);
+}
+
+/* Lightbox: de vergrote afbeelding over de hele pagina */
+.lightbox {
+    position: fixed;
+    inset: 0;
+    z-index: 200;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: var(--ruimte);
+    background-color: rgba(0, 0, 0, 0.9);
+}
+
+/* Het hidden-attribuut moet winnen van display: flex */
+.lightbox[hidden] {
+    display: none;
+}
+
+.lightbox figure {
+    max-width: 1100px;
+    text-align: center;
+}
+
+.lightbox img {
+    max-height: 80vh;
+    margin: 0 auto;
+    border: 1px solid var(--rand);
+}
+
+.lightbox figcaption {
+    margin-top: 12px;
+    font-family: var(--titel-font);
+    color: var(--goud);
+}
+
+.lightbox-sluiten {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    background: none;
+    border: none;
+    color: var(--tekst);
+    font-size: 2.5rem;
+    cursor: pointer;
+}
+
+@media (min-width: 768px) {
+    .galerij {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 992px) {
+    .galerij {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
